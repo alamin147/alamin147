@@ -77,7 +77,9 @@ Always building, always learning, always improving. Let's connect and create som
 
 
 <br/>
-
+<!-- <p align="center">
+  <img src="https://skillicons.dev/icons?i=go,java,spring,ts,react,nextjs,py,bash,linux,arch,docker,git,idea&perline=13" alt="Tech stack" />
+</p> -->
 ## 💼 Skills
 
 <p align="center">
