@@ -204,7 +204,11 @@ Always building, always learning, always improving. Let's connect and create som
 
 
 <div align="center">
-
+<p align="center">
+  <img src="metrics.svg" alt="GitHub metrics" />
+</p>
+<br/>
+  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alamin147/alamin147/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alamin147/alamin147/output/github-snake.svg" />
